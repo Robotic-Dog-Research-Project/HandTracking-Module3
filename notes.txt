@@ -1,0 +1,14 @@
+left leg:
+no hands: 00
+left up: 01
+left down: 10
+
+
+right leg:
+no hands: 00
+right  up: 01
+right down: 10
+
+
+
+mqtt with two channels
